@@ -2,7 +2,7 @@
 
 # 🐟 海拥摸鱼游乐场（moyu）
 
-**2026 全新升级：18 款精选高颜值 3D / WebGL 网页作品 + 30 款本地开箱即玩源码 + 2000+ 在线游戏库**
+**2026 全新升级：19 款精选高颜值 3D / WebGL 网页作品 + 30 款本地开箱即玩源码 + 2000+ 在线游戏库**
 
 [![Stars](https://img.shields.io/github/stars/haiyong-dev/moyu?style=social)](https://github.com/haiyong-dev/moyu)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
@@ -13,7 +13,7 @@
 
 ---
 
-## 🔥 2026 精选 3D / WebGL 作品（18 款）
+## 🔥 2026 精选 3D / WebGL 作品（19 款）
 
 ### 🕹️ 本仓库内置单文件 3D 源码（5 款，下载双击即玩）
 
@@ -25,10 +25,11 @@
 | <img src="assets/covers/fjord-flight.jpg" width="180" /> | **🛩️ 峡湾水上飞机 Fjord Flight** | 3D 北欧峡湾水上飞机起降与自由飞行模拟，单文件直开 | [在线直玩](https://game.haiyong.site/fjord-flight/) · [本仓库源码](featured/fjord-flight/index.html) |
 | <img src="assets/covers/storm-passage.jpg" width="180" /> | **⛵ 风暴航路 Storm Passage** | 狂风巨浪 3D 航海生存冒险，沉浸式海洋波浪与风暴氛围 | [在线直玩](https://game.haiyong.site/storm-passage/) · [本仓库源码](featured/storm-passage/index.html) |
 
-### ⭐ 精选 MIT / 开源 3D 与独立网页游戏（10 款）
+### ⭐ 精选 MIT / 开源 3D 与独立网页游戏（11 款）
 
 | 预览 | 作品 | 技术亮点 | 在线体验 / 原仓库 |
 | :---: | --- | --- | --- |
+| <img src="assets/covers/changthang-drive.jpg" width="180" /> | **🏔️ 羌塘无人区 Changthang Drive** | 藏北高原 3D 越野驾驶，沿羌塘湖岸穿过风马旗与碎石弯道，雪山脚下 2.4 公里沉浸漫游 | [在线直玩](https://game.haiyong.site/changthang-drive/) · [原仓库](https://github.com/www222fff/changthang-drive) |
 | <img src="assets/covers/tidewater.jpg" width="180" /> | **🎣 海岛钓鱼 Tidewater** | 写实 3D 热带海岛，频谱海浪 + 体积云光线步进 + 46 组音效（已汉化） | [在线直玩（汉化版）](https://game.haiyong.site/tidewater/) · [MIT 原仓库](https://github.com/dgreenheck/tidewater) |
 | <img src="assets/covers/grid-rush.jpg" width="180" /> | **🏎️ 方程式极速冲刺 Grid Rush** | 雨后湿地倒影 3D 网页方程式赛车，流畅漂移超车 | [在线直玩](https://game.haiyong.site/grid-rush/) · [开源源码](https://github.com/wy51ai/w-grid-rush) |
 | <img src="assets/covers/summer-cycle.jpg" width="180" /> | **🚲 夏日吉卜力单车 Summer Cycle** | 治愈系吉卜力动画画风 3D 单车骑行，夏日微风与光影质感 | [在线直玩](https://game.haiyong.site/summer-cycle/) · [MIT 原仓库](https://github.com/StarKnightt/summer-cycle) |
