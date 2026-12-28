@@ -2,7 +2,7 @@
 
 # 🐟 海拥摸鱼游乐场（moyu）
 
-**2026 全新升级：19 款精选高颜值 3D / WebGL 网页作品 + 30 款本地开箱即玩源码 + 2000+ 在线游戏库**
+**2026 全新升级：47 款精选高颜值 3D / WebGL 网页作品 + 30 款本地开箱即玩源码 + 2000+ 在线游戏库**
 
 [![Stars](https://img.shields.io/github/stars/haiyong-dev/moyu?style=social)](https://github.com/haiyong-dev/moyu)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
@@ -13,7 +13,7 @@
 
 ---
 
-## 🔥 2026 精选 3D / WebGL 作品（19 款）
+## 🔥 2026 精选 3D / WebGL 作品（47 款）
 
 ### 🕹️ 本仓库内置单文件 3D 源码（5 款，下载双击即玩）
 
@@ -25,11 +25,39 @@
 | <img src="assets/covers/fjord-flight.jpg" width="180" /> | **🛩️ 峡湾水上飞机 Fjord Flight** | 3D 北欧峡湾水上飞机起降与自由飞行模拟，单文件直开 | [在线直玩](https://game.haiyong.site/fjord-flight/) · [本仓库源码](featured/fjord-flight/index.html) |
 | <img src="assets/covers/storm-passage.jpg" width="180" /> | **⛵ 风暴航路 Storm Passage** | 狂风巨浪 3D 航海生存冒险，沉浸式海洋波浪与风暴氛围 | [在线直玩](https://game.haiyong.site/storm-passage/) · [本仓库源码](featured/storm-passage/index.html) |
 
-### ⭐ 精选 MIT / 开源 3D 与独立网页游戏（11 款）
+### ⭐ 精选 MIT / 开源 3D 与独立网页游戏（39 款）
 
 | 预览 | 作品 | 技术亮点 | 在线体验 / 原仓库 |
 | :---: | --- | --- | --- |
 | <img src="assets/covers/changthang-drive.jpg" width="180" /> | **🏔️ 羌塘无人区 Changthang Drive** | 藏北高原 3D 越野驾驶，沿羌塘湖岸穿过风马旗与碎石弯道，雪山脚下 2.4 公里沉浸漫游 | [在线直玩](https://game.haiyong.site/changthang-drive/) · [原仓库](https://github.com/www222fff/changthang-drive) |
+| <img src="assets/covers/perigee.jpg" width="180" /> | **🌙 近地点明月 Perigee** | 化身月亮在近地点轨道漫游，沉浸式光影与潮汐引力体验 | [在线直玩](https://game.haiyong.site/perigee/) · [原仓库](https://github.com/tempura-code/perigee) |
+| <img src="assets/covers/voidbloom.jpg" width="180" /> | **🏝️ 虚空浮岛81 Voidbloom** | 81 座漂浮在虚空中的奇幻岛屿，自由探索与解谜冒险 | [在线直玩](https://game.haiyong.site/voidbloom/) · [原仓库](https://github.com/alwayspriyesh/voidbloom) |
+| <img src="assets/covers/echo-play.jpg" width="180" /> | **⏳ 回声时间解谜 Echo Play** | 利用时间回声与分身协作通关的第一人称 3D 益智解谜（已汉化） | [在线直玩](https://game.haiyong.site/echo-play/) · [原仓库](https://github.com/futsalife24-bot/echo-play) |
+| <img src="assets/covers/stay-tuned.jpg" width="180" /> | **📺 后室请勿换台 Stay Tuned** | 复古电视信号与后室题材 3D 氛围探索，手持手电与指南针寻找出路（已汉化） | [在线直玩](https://game.haiyong.site/stay-tuned/) · [原仓库](https://github.com/kevintngo/stay-tuned) |
+| <img src="assets/covers/kowloon-1989.jpg" width="180" /> | **🏙️ 九龙城寨1989 Kowloon 1989** | 高密度霓虹霓影 3D 还原 1989 年九龙城寨街巷，沉浸式步行漫游 | [在线直玩](https://game.haiyong.site/kowloon-1989/) · [MIT 原仓库](https://github.com/nailai-ai-dll/kowloon) |
+| <img src="assets/covers/sunflower-drive.jpg" width="180" /> | **🌻 梵高向日葵驾驶 Sunflower Drive** | 穿梭在梵高油画笔触的金色向日葵花海与星夜公路间的 3D 驾驶体验 | [在线直玩](https://game.haiyong.site/sunflower-drive/) · [ISC 原仓库](https://github.com/sepehr071/sunflower-drive) |
+| <img src="assets/covers/operation-ironhold.jpg" width="180" /> | **🔫 铁堡行动 FPS Operation Ironhold** | 快节奏纯前端 3D 第一人称战术射击，支持站内积分排行榜 | [在线直玩](https://game.haiyong.site/operation-ironhold/) · [MIT 原仓库](https://github.com/StarKnightt/operation-ironhold) |
+| <img src="assets/covers/jungle-trail.jpg" width="180" /> | **🌿 丛林秘境漫步 Jungle Trail** | 热带雨林光影与植被细节丰富的 3D 丛林小径探索体验 | [在线直玩](https://game.haiyong.site/jungle-trail/) · [MIT 原仓库](https://github.com/StarKnightt/jungle-trail) |
+| <img src="assets/covers/rubiks-cube-3d.jpg" width="180" /> | **🧊 3D 炫彩魔方 Rubik's Cube 3D** | 支持鼠标/触屏流畅旋转与自由打乱复原的 3D 网页魔方 | [在线直玩](https://game.haiyong.site/rubiks-cube-3d/) · [MIT 原仓库](https://github.com/pengfeiw/rubiks-cube) |
+| <img src="assets/covers/leonida.jpg" width="180" /> | **🌴 列奥尼达开放世界 LEONIDA** | 迈阿密海滨风格 3D 开放世界自由驾驶与城市探索 | [在线直玩](https://game.haiyong.site/leonida/) · [MIT 原仓库](https://github.com/bridge-mind/leonida) |
+| <img src="assets/covers/server-survival.jpg" width="180" /> | **🖥️ 云服务器保卫战 Server Survival** | 程序员必玩！搭建负载均衡、数据库与缓存防线抵御流量洪峰（已汉化 + 排行榜） | [在线直玩](https://game.haiyong.site/server-survival/) · [MIT 原仓库](https://github.com/pshenok/server-survival) |
+| <img src="assets/covers/three-descent.jpg" width="180" /> | **🚀 立体走廊空战 Three.js Descent** | Three.js 作者打造的 6 自由度立体隧道飞行射击演示 | [在线直玩](https://game.haiyong.site/three-descent/) · [MIT 原仓库](https://github.com/mrdoob/three-descent) |
+| <img src="assets/covers/emerald-bayou.jpg" width="180" /> | **🚤 沼泽气垫船 Emerald Bayou** | 驾驶气垫船穿梭在迷雾沼泽与水道之间的 3D 竞速冒险（已汉化） | [在线直玩](https://game.haiyong.site/emerald-bayou/) · [MIT 原仓库](https://github.com/Vheissu/emerald-bayou) |
+| <img src="assets/covers/hexgl.jpg" width="180" /> | **⚡ 极速反重力飞船 HexGL** | 经典科幻高速反重力飞船竞速 WebGL 代表作 | [在线直玩](https://game.haiyong.site/hexgl/) · [MIT 原仓库](https://github.com/BKcore/HexGL) |
+| <img src="assets/covers/starfall.jpg" width="180" /> | **🛸 太空即时战略 Starfall** | 在星际星系中调度舰队、占领星球的网页 3D 即时战略游戏 | [在线直玩](https://game.haiyong.site/starfall/) · [MIT 原仓库](https://github.com/e01-ai/starfall) |
+| <img src="assets/covers/demolition-derby.jpg" width="180" /> | **💥 撞车竞技场 Demolition Derby** | 硬核 3D 碰撞物理毁灭赛车竞技场，撞翻所有对手 | [在线直玩](https://game.haiyong.site/demolition-derby/) · [MIT 原仓库](https://github.com/drcollect/demolition-derby) |
+| <img src="assets/covers/bonbon-rally.jpg" width="180" /> | **🍬 糖果拉力赛 Bonbon Rally** | 明快糖果色彩与可爱物理手感的 3D 网页拉力赛车 | [在线直玩](https://game.haiyong.site/bonbon-rally/) · [原仓库](https://github.com/lxfater/bonbon-rally) |
+| <img src="assets/covers/keyboard-skies.jpg" width="180" /> | **⌨️ 云端键盘兔跑酷 Keyboard Skies** | 在悬浮于云端的巨型机械键盘上跳跃奔跑的创意 3D 跑酷 | [在线直玩](https://game.haiyong.site/keyboard-skies/) · [MIT 原仓库](https://github.com/kevintngo/keyboard-skies) |
+| <img src="assets/covers/tria-prima.jpg" width="180" /> | **🔮 暗黑三原质 Tria Prima** | 炼金术三原质主题的 3D 暗黑动作地牢冒险（已汉化） | [在线直玩](https://game.haiyong.site/tria-prima/) · [MIT 原仓库](https://github.com/winchxyz/tria-prima) |
+| <img src="assets/covers/sublevel-07.jpg" width="180" /> | **🎯 地下设施射击 SUBLEVEL 07** | 科幻地下研究设施第一人称 3D 射击闯关 | [在线直玩](https://game.haiyong.site/sublevel-07/) · [MIT 原仓库](https://github.com/wquguru/fable52-fps-repro) |
+| <img src="assets/covers/red-clay-chase.jpg" width="180" /> | **🏎️ 红土公路追逐 Red Clay Chase** | 红土峡谷公路高速飙车与追逐漂移体验 | [在线直玩](https://game.haiyong.site/red-clay-chase/) · [MIT 原仓库](https://github.com/noclipepe/red-clay-chase) |
+| <img src="assets/covers/midnight-grid.jpg" width="180" /> | **🌃 城市追逐驾驶 Midnight Grid** | 午夜霓虹网格都市中的高速 3D 追逐驾驶 | [在线直玩](https://game.haiyong.site/midnight-grid/) · [MIT 原仓库](https://github.com/mikenevermiss/midnight-grid) |
+| <img src="assets/covers/crimson-comet.jpg" width="180" /> | **🎢 阳光主题乐园过山车 Crimson Comet** | 第一人称沉浸式体验阳光游乐园高速 3D 过山车 | [在线直玩](https://game.haiyong.site/crimson-comet/) · [MIT 原仓库](https://github.com/StarKnightt/rollercoaster) |
+| <img src="assets/covers/ink-flight.jpg" width="180" /> | **✈️ 速写本纸飞机 Ink Flight** | 手绘速写本风格 3D 纸飞机滑翔与空中收集 | [在线直玩](https://game.haiyong.site/ink-flight/) · [MIT 原仓库](https://github.com/StarKnightt/ink-flight) |
+| <img src="assets/covers/cinderwatch.jpg" width="180" /> | **🏰 余烬守望塔防 Cinderwatch** | 中世纪奇幻画风 3D 策略塔防，建造炮塔守卫据点（已汉化） | [在线直玩](https://game.haiyong.site/cinderwatch/) · [MIT 原仓库](https://github.com/kevintngo/cinderwatch) |
+| <img src="assets/covers/lowlight.jpg" width="180" /> | **🦅 暮光低空飞行 LOWLIGHT** | 暮色微光下的 3D 贴地低空穿梭飞行体验 | [在线直玩](https://game.haiyong.site/lowlight/) · [MIT 原仓库](https://github.com/kevintngo/lowlight) |
+| <img src="assets/covers/pocketling-2.jpg" width="180" /> | **🐾 口袋电子宠物2 Pocketling 2** | 高互动感 3D 网页电子宠物续作，喂食陪伴与趣味小互动 | [在线直玩](https://game.haiyong.site/pocketling-2/) · [MIT 原仓库](https://github.com/kevintngo/pocketling2) |
+| <img src="assets/covers/pocketling.jpg" width="180" /> | **🐣 口袋电子宠物 Pocketling** | 温馨可爱的 3D 网页口袋宠物养成体验 | [在线直玩](https://game.haiyong.site/pocketling/) · [MIT 原仓库](https://github.com/kevintngo/pocketling) |
 | <img src="assets/covers/tidewater.jpg" width="180" /> | **🎣 海岛钓鱼 Tidewater** | 写实 3D 热带海岛，频谱海浪 + 体积云光线步进 + 46 组音效（已汉化） | [在线直玩（汉化版）](https://game.haiyong.site/tidewater/) · [MIT 原仓库](https://github.com/dgreenheck/tidewater) |
 | <img src="assets/covers/grid-rush.jpg" width="180" /> | **🏎️ 方程式极速冲刺 Grid Rush** | 雨后湿地倒影 3D 网页方程式赛车，流畅漂移超车 | [在线直玩](https://game.haiyong.site/grid-rush/) · [开源源码](https://github.com/wy51ai/w-grid-rush) |
 | <img src="assets/covers/summer-cycle.jpg" width="180" /> | **🚲 夏日吉卜力单车 Summer Cycle** | 治愈系吉卜力动画画风 3D 单车骑行，夏日微风与光影质感 | [在线直玩](https://game.haiyong.site/summer-cycle/) · [MIT 原仓库](https://github.com/StarKnightt/summer-cycle) |
