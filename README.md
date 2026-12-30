@@ -4,7 +4,7 @@
 
 **2026 全新升级：47 款精选高颜值 3D / WebGL 网页作品 + 30 款本地开箱即玩源码 + 2000+ 在线游戏库**
 
-[![Stars](https://img.shields.io/github/stars/haiyong-dev/moyu?style=social)](https://github.com/haiyong-dev/moyu)
+[![Stars](https://img.shields.io/github/stars/wanghao221/moyu?style=social)](https://github.com/wanghao221/moyu)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Online Demo](https://img.shields.io/badge/Online-game.haiyong.site-0ea5e9.svg)](https://game.haiyong.site/)
 [![3D Gallery](https://img.shields.io/badge/3D_Gallery-3d.haiyong.site-6366f1.svg)](https://3d.haiyong.site/christmas/)
@@ -156,7 +156,7 @@ moyu/
 ## 🚀 本地运行方式
 
 ```bash
-git clone https://github.com/haiyong-dev/moyu.git
+git clone https://github.com/wanghao221/moyu.git
 cd moyu
 # 直接双击 index.html，或使用任意静态服务器打开：
 npx serve .
